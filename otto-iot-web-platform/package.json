@@ -1,0 +1,28 @@
+{
+  "name": "ottobot-web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "next lint",
+    "start:prod": "next start -H 127.0.0.1 -p 3000"
+  },
+  "dependencies": {
+    "mqtt": "5.14.1",
+    "next": "^15.5.25",
+    "node-edge-tts": "^1.2.12",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.9",
+    "@types/react": "19.1.9",
+    "@types/react-dom": "19.1.7",
+    "typescript": "5.9.2"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
+}
